@@ -1,0 +1,190 @@
+[
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_ic_brecho_logo.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/ic_brecho_logo.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_loc.png.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/loc.png"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/font_font.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/font/font.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/layout_item_produto.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/layout/item_produto.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_bg_card_produto.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/bg_card_produto.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_calca.jpg.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/calca.jpg"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_bg_gradient_login.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/bg_gradient_login.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/font_fonti.ttf.flat",
+        "source": "com.taina.meubrecho.app-main-40:/font/fonti.ttf"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_look4.png.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/look4.png"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_logo.png.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/logo.png"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/font_shantell_sans.ttf.flat",
+        "source": "com.taina.meubrecho.app-main-40:/font/shantell_sans.ttf"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_look3.jpg.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/look3.jpg"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_moletom1.jpg.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/moletom1.jpg"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_blusinha.jpg.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/blusinha.jpg"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/layout_activity_compra.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/layout/activity_compra.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_look2.png.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/look2.png"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_banner.png.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/banner.png"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/layout_activity_brecho.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/layout/activity_brecho.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_look1.png.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/look1.png"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_ic_camera.png.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/ic_camera.png"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_bg_card_white.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/bg_card_white.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/font_vanila.ttf.flat",
+        "source": "com.taina.meubrecho.app-main-40:/font/vanila.ttf"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_bg_edittext.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/bg_edittext.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_ic_inicio.png.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/ic_inicio.png"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/layout_activity_gerenciar_produtos.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/layout/activity_gerenciar_produtos.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_sainha.jpg.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/sainha.jpg"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_moletom2.jpg.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/moletom2.jpg"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/layout_activity_login.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/drawable_bg_img_produto.xml.flat",
+        "source": "com.taina.meubrecho.app-main-40:/drawable/bg_img_produto.xml"
+    },
+    {
+        "merged": "com.taina.meubrecho.app-debug-38:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.taina.meubrecho.app-main-40:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    }
+]

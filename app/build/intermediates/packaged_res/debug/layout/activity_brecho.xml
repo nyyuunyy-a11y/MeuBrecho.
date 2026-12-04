@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#FFF0F5"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvNomeLoja"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Meu Brechó"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#444444" />
+
+        <TextView
+            android:id="@+id/tvBoasVindas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Olá, taina! 👋"
+            android:textSize="14sp"
+            android:textColor="#888888"
+            android:layout_marginEnd="12dp" />
+
+        <Button
+            android:id="@+id/btnCarrinho"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="🛍 Carrinho (0)"
+            android:textSize="12sp"
+            android:backgroundTint="#F8A0B8"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+    <!-- CONTEÚDO COM SCROLL -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- BANNER -->
+            <ImageView
+                android:id="@+id/imgBanner"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/banner"
+                android:scaleType="centerCrop"
+                android:contentDescription="Banner do brechó" />
+
+            <!-- Frase do banner -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="REINVENTE. REUSE. ARRASE."
+                android:textSize="13sp"
+                android:textColor="#FFFFFF"
+                android:background="#F8A0B8"
+                android:padding="8dp"
+                android:gravity="center"
+                android:letterSpacing="0.15" />
+
+            <!-- SEÇÃO NOVIDADES -->
+            <TextView
+                android:id="@+id/tvNovidades"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="NOVIDADES"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#444444"
+                android:gravity="center"
+                android:paddingTop="24dp"
+                android:paddingBottom="16dp" />
+
+            <!-- PRODUTO 1 - Saia -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:background="@drawable/bg_card_produto"
+                android:layout_margin="12dp">
+
+                <ImageView
+                    android:id="@+id/imgSaia"
+                    android:layout_width="100dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/sainha"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Saia"
+                    android:background="@drawable/bg_img_produto" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:paddingStart="16dp"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Saia"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#444444" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Peça elegante e versátil"
+                        android:textSize="12sp"
+                        android:textColor="#999999"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="R$ 59,90"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#E91E8C"
+                        android:layout_marginBottom="10dp" />
+
+                    <Button
+                        android:id="@+id/btnComprarSaia"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:text="Comprar"
+                        android:textSize="12sp"
+                        android:backgroundTint="#F8A0B8"
+                        android:textColor="#FFFFFF" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- PRODUTO 2 - Blusinha -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:background="@drawable/bg_card_produto"
+                android:layout_margin="12dp">
+
+                <ImageView
+                    android:id="@+id/imgBlusinha"
+                    android:layout_width="100dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/blusinha"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Blusinha"
+                    android:background="@drawable/bg_img_produto" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:paddingStart="16dp"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Blusinha"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#444444" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Leve e estilosa"
+                        android:textSize="12sp"
+                        android:textColor="#999999"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="R$ 55,00"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#E91E8C"
+                        android:layout_marginBottom="10dp" />
+
+                    <Button
+                        android:id="@+id/btnComprarBlusinha"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:text="Comprar"
+                        android:textSize="12sp"
+                        android:backgroundTint="#F8A0B8"
+                        android:textColor="#FFFFFF" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- PRODUTO 3 - Moletom -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:background="@drawable/bg_card_produto"
+                android:layout_margin="12dp">
+
+                <ImageView
+                    android:id="@+id/imgMoletom"
+                    android:layout_width="100dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/moletom1"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Moletom"
+                    android:background="@drawable/bg_img_produto" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:paddingStart="16dp"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Moletom"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#444444" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Conforto e estilo"
+                        android:textSize="12sp"
+                        android:textColor="#999999"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="R$ 69,90"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#E91E8C"
+                        android:layout_marginBottom="10dp" />
+
+                    <Button
+                        android:id="@+id/btnComprarMoletom"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:text="Comprar"
+                        android:textSize="12sp"
+                        android:backgroundTint="#F8A0B8"
+                        android:textColor="#FFFFFF" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- PRODUTO 4 - Calça -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:background="@drawable/bg_card_produto"
+                android:layout_margin="12dp">
+
+                <ImageView
+                    android:id="@+id/imgCalca"
+                    android:layout_width="100dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/calca"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Calça"
+                    android:background="@drawable/bg_img_produto" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:paddingStart="16dp"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Calça"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#444444" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Moderna e confortável"
+                        android:textSize="12sp"
+                        android:textColor="#999999"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="R$ 79,90"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#E91E8C"
+                        android:layout_marginBottom="10dp" />
+
+                    <Button
+                        android:id="@+id/btnComprarCalca"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:text="Comprar"
+                        android:textSize="12sp"
+                        android:backgroundTint="#F8A0B8"
+                        android:textColor="#FFFFFF" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- RODAPÉ -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#F8A0B8"
+                android:padding="24dp"
+                android:gravity="center"
+                android:layout_marginTop="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="marque a gente"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@meubrecho"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

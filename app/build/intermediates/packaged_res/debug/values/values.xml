@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#FF000000</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="rosa_claro">#FFF0F5</color>
+    <color name="rosa_escuro">#E07090</color>
+    <color name="rosa_fundo">#F8CDDA</color>
+    <color name="rosa_pink">#E91E8C</color>
+    <color name="rosa_principal">#F8A0B8</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="texto_escuro">#444444</color>
+    <color name="texto_medio">#777777</color>
+    <color name="vermelho_erro">#E53935</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Meu Brechó</string>
+    <style name="Theme.MeuBrecho" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/rosa_principal</item>
+        <item name="colorPrimaryVariant">@color/rosa_escuro</item>
+        <item name="colorOnPrimary">@color/branco</item>
+        <item name="colorSecondary">@color/rosa_claro</item>
+        <item name="colorSecondaryVariant">@color/rosa_fundo</item>
+        <item name="colorOnSecondary">@color/texto_escuro</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/rosa_escuro</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
